@@ -1,0 +1,5 @@
+pyodbc
+pymysql
+cryptography
+openpyxl
+pyinstaller

@@ -1,4 +1,117 @@
 {
-  "files": {},
+  "files": {
+    "README.md": {
+      "drive_file_id": "1Ku5WNZtuHqLiBEoEDecVe4NfaNTP6VCI",
+      "md5_checksum": "dcba72075b22653dfc0f007f55546396",
+      "mime_type": "text/markdown",
+      "sha256": "047120603e777ddf34682b12bf7f50bf63fca1fbd12c9612db74c15d843b3f65",
+      "size": 62573
+    },
+    "Schema_Diff_도구_사용_가이드.md": {
+      "drive_file_id": "1yRXQzOuVx4qURzgFhv174Z70yqx6ONco",
+      "md5_checksum": "ba023a46e8be8a58da297ad4f81d917b",
+      "mime_type": "text/markdown",
+      "sha256": "e6e295e5a1dcf2ce1098d8010046923064e68e9fdd57d88d60e28d0d051747e6",
+      "size": 16101
+    },
+    "build_Schema Diff.bat": {
+      "drive_file_id": "1IsYS9L8XV9ga93nWLfTMjcRZXbtmhE6Y",
+      "md5_checksum": "40be3e4f751877f0a440996202dd79e5",
+      "mime_type": "application/x-msdos-program",
+      "sha256": "4a3eb2b5ef0f8ecf4fe5adc4893f6628e174d4524a571c28aa1ec218bc7056e1",
+      "size": 2315
+    },
+    "config.ini": {
+      "drive_file_id": "1PGSurUpbysejSwr1FndENgrUA8HXCZoP",
+      "md5_checksum": "bba05d4b2b2152d7c17eeb18288ac025",
+      "mime_type": "application/octet-stream",
+      "sha256": "ce481b5b90f12b3cb18d4583807349bc6e9ec9e76c455ce6ebbd33107052476c",
+      "size": 797
+    },
+    "main.py": {
+      "drive_file_id": "1V9rdQYhfdOuPm9deeA7XZPzIfFeVkiGj",
+      "md5_checksum": "969e7f41411f29d5695336bbd9adae11",
+      "mime_type": "text/x-python",
+      "sha256": "20a2cf7f2e93092111dff47ddc22d3ab8d6964112fdcb52f9ab389d494ef7762",
+      "size": 1832
+    },
+    "requirements.txt": {
+      "drive_file_id": "1n9VFJvy-fcJRkPkGAprHJutuQW-GjamE",
+      "md5_checksum": "e0f91e8b245c5552cd9ef8d79cc455ea",
+      "mime_type": "text/plain",
+      "sha256": "bec859ad791bee72410cf8c54a5c28e21c1aff5c9b362330c820eb2cba85fd4a",
+      "size": 49
+    },
+    "schema_diff/__init__.py": {
+      "drive_file_id": "1uTz8BoKdlkz-P_APrhSpziIVreujIy1M",
+      "md5_checksum": "15b406f7e644c574af57ceb6c05c548f",
+      "mime_type": "text/x-python",
+      "sha256": "2a92694aa9063d7dc00499252dcd36cee622bcbfad24d7476d4be62da4f61260",
+      "size": 106
+    },
+    "schema_diff/backup.py": {
+      "drive_file_id": "15Tw97vAfol1Z-MXWjzU2gZsgenO9VkW-",
+      "md5_checksum": "5dac2764fe8fb9847e6bdae0e942f9bc",
+      "mime_type": "text/x-python",
+      "sha256": "cf3170ca8db012f27300f76aabdf5597f8ac7214d8cf4303a0f94604eabc80f0",
+      "size": 32203
+    },
+    "schema_diff/capture.py": {
+      "drive_file_id": "1SjvOdLc2TFvSVftNhXJtsbhuNaqM4uK7",
+      "md5_checksum": "3bfa8e55f6edc585896de4d543678eea",
+      "mime_type": "text/x-python",
+      "sha256": "1b857fc300270c9f8928658a496bd349a3e754a786ef2689ec8c5faca39f41da",
+      "size": 17070
+    },
+    "schema_diff/cli.py": {
+      "drive_file_id": "1htlV6vdf4OCRjVK2gEhdcBSIz_Lzdk2e",
+      "md5_checksum": "a4ded8a21899336f17df7511847e8780",
+      "mime_type": "text/x-python",
+      "sha256": "16e3c57cf3c6a1b98ede25e1f5f6d08162628c3ddb2ca7b313e39ae273d6cca4",
+      "size": 39898
+    },
+    "schema_diff/config.py": {
+      "drive_file_id": "1PyYc-I_5_NvZBuSYGpzVhReh5G6u9K2-",
+      "md5_checksum": "bf5cea79bd760db40d1d380fef98f845",
+      "mime_type": "text/x-python",
+      "sha256": "3fec9206dec61cf984d592014fae10fea759d6c7c9aed9f15599573b02c580ff",
+      "size": 6750
+    },
+    "schema_diff/db.py": {
+      "drive_file_id": "1wABa1i2MjlkWj98946dnAKW_oydVJ3r1",
+      "md5_checksum": "d9ead3bd2e726cda50e9544eb05f5bf0",
+      "mime_type": "text/x-python",
+      "sha256": "048c32026d72e8e02c89c0afda895240bb6228f11d8afe123feee4e0d3af2d5b",
+      "size": 7335
+    },
+    "schema_diff/diff_engine.py": {
+      "drive_file_id": "15S4W2_5c0fJjt6qdRo9YCq7L0rTtSBbS",
+      "md5_checksum": "ea600b79c828c22b9cff653c87dcd260",
+      "mime_type": "text/x-python",
+      "sha256": "5f3b29828ba6f36bc720d9ddf2de8b267cd8b11f5130c6fbe772cbe172ea268d",
+      "size": 31571
+    },
+    "schema_diff/mysql_capture.py": {
+      "drive_file_id": "11HNLyPjGagV_Ic7FZEa1Dj1tz2NTVQwV",
+      "md5_checksum": "02d5f2bd35cd09da4759b0333a0976e0",
+      "mime_type": "text/x-python",
+      "sha256": "9e397d79505fa70b28051699c01b18536cd4db4519b6b1750e42fd9a9ffa99df",
+      "size": 17935
+    },
+    "schema_diff/report.py": {
+      "drive_file_id": "1usG5zSwCS8fnZVgzttjrGSX92BQy-bby",
+      "md5_checksum": "f6b8ecc0068a93369d9f828381684ffc",
+      "mime_type": "text/x-python",
+      "sha256": "731f0d262befae1e54d353b251408c82129593e3b77340947d03d752fb45ec1e",
+      "size": 25692
+    },
+    "schema_diff/settings.py": {
+      "drive_file_id": "1FGJPTF2W6AiqVB_qPfASrcQsnaTwt8uc",
+      "md5_checksum": "a3697723abb8dc7d8fe0ce3574834833",
+      "mime_type": "text/x-python",
+      "sha256": "69c152bc89d8f6395f2918058203729ef486acefd2613608014e8bcb98d74a56",
+      "size": 7613
+    }
+  },
   "schema_version": 2
 }
