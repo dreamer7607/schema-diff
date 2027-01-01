@@ -111,20 +111,6 @@
       "mime_type": "text/x-python",
       "sha256": "69c152bc89d8f6395f2918058203729ef486acefd2613608014e8bcb98d74a56",
       "size": 7613
-    },
-    "test1.txt": {
-      "drive_file_id": "10Cl6rG_zUzsHeWxr0EidfyEZD0HUoOTL",
-      "md5_checksum": "e978c513252fe77c3867834ff3882a5a",
-      "mime_type": "text/plain",
-      "sha256": "c8e52a7c66578404d38b5c9242a156d5d69eec689a31d26361db10d6988e4229",
-      "size": 36
-    },
-    "test2.txt": {
-      "drive_file_id": "191Dx3P_LdhbxO1P74UwJQzleWJN2YxU5",
-      "md5_checksum": "1afa84d5c234a8e11511052df02c2fca",
-      "mime_type": "text/plain",
-      "sha256": "5b9e449156538c4d8c3d42bea4bbf181ff7e6650b6fbd4be610f5cdd11cad4a7",
-      "size": 36
     }
   },
   "schema_version": 2
