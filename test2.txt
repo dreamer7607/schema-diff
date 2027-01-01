@@ -1,1 +1,0 @@
-Schema Diff automation validation 2
